@@ -184,8 +184,7 @@ Prueba de concepto de un cliente y un servidor que se comunican mediante un prot
 ## 🛠️ Tecnologías
 
 ### Lenguajes
-
-`Go` · `Java` · `Python` · `C` · `JavaScript` · `Bash` · `Clojure` · `SQL`
+`Go` · `Java` · `Python` · `C` · `C++` · `JavaScript` · `TypeScript` · `Bash` · `Clojure` · `SQL`
 
 ### Herramientas y tecnologías
 
