@@ -143,6 +143,28 @@ Incluye distintas implementaciones y ejercicios orientados a comprender el funci
 
 ---
 
+### 🌾 Stardew Valley — Threads
+
+Servidor multicliente para una versión del juego **Stardew Valley**, desarrollado individualmente en **Taller de Programación (FIUBA)**. Implementa un servidor con un thread por cliente, monitores para sincronizar las partidas compartidas, manejo de recursos con RAII y manejo de errores mediante excepciones.
+
+* **Tecnologías:** C++17, POSIX threads, Linux
+* **Conceptos:** Concurrencia, sincronización (monitores y colas), RAII, programación multihilo.
+
+🔗 [Ver repositorio](https://github.com/Valenn32005/threads-tp)
+
+---
+
+### 🔌 Stardew Valley — Sockets
+
+Prueba de concepto de un cliente y un servidor que se comunican mediante un protocolo binario big-endian sobre **sockets**, desarrollada en **Taller de Programación (FIUBA)**. Incluye la serialización de enteros de 8 y 16 bits a bytes.
+
+* **Tecnologías:** C++20, sockets TCP, Linux
+* **Conceptos:** Programación de red, protocolos binarios, endianness, cliente/servidor.
+
+🔗 [Ver repositorio](https://github.com/Valenn32005/sockets-tp)
+
+---
+
 ## 🛠️ Tecnologías
 
 ### Lenguajes
