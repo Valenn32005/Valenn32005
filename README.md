@@ -13,6 +13,22 @@ Actualmente continúo ampliando mis conocimientos y buscando nuevos desafíos qu
 ---
 
 ## 🚀 Proyectos destacados
+---
+
+### 🛠️ AlToque
+
+Plataforma web que conecta **clientes con profesionales de servicios** para solicitar, cotizar y contratar trabajos de forma segura. Desarrollada en equipo durante la cursada de **Gestión del Desarrollo de Sistemas Informáticos (FIUBA)**, siguiendo un proceso ágil completo: Lean Inception, backlog de User Stories, prototipos en Figma, sprints y entrega de un **MVP desplegado**.
+
+El sistema cubre el ciclo completo de un trabajo, desde la solicitud (incluidas las urgentes) hasta la calificación mutua. Incluye pagos con **retención de fondos**, un **asistente de IA** para cotizaciones, **reseñas y calificaciones** de ambos lados, **reclamos con aporte de evidencias**, **verificación de identidad** mediante un microservicio independiente, planes premium y un **modo administrador** para la gestión de reportes.
+
+* **Backend:** API REST con lógica de negocio, pagos, calificaciones y disputas, más un microservicio de verificación de identidad, desplegado con Docker en Render.
+* **Frontend:** aplicación web con vistas diferenciadas para Cliente y Profesional, y panel de administración.
+* **Tecnologías:** Java, Spring Boot, PostgreSQL, Docker, Render.
+* **Conceptos:** Gestión de proyectos ágiles, Lean Inception, User Stories, arquitectura de software, microservicios, API REST, testing end-to-end, diseño de prototipos y trabajo colaborativo.
+
+🔗 [Backend](https://github.com/Valenn32005/altoque-backend) · [Frontend](https://github.com/Valenn32005/altoque-frontend)
+
+---
 
 ### 🛫 Algueiza Flight System
 
