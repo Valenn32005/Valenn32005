@@ -13,7 +13,6 @@ Actualmente continúo ampliando mis conocimientos y buscando nuevos desafíos qu
 ---
 
 ## 🚀 Proyectos destacados
----
 
 ### 🛠️ AlToque
 
