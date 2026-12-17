@@ -195,9 +195,9 @@ Prueba de concepto de un cliente y un servidor que se comunican mediante un prot
 `Estructuras de Datos` · `Algoritmos` · `POO` · `MVC` · `BDD` · `Testing` · `API REST` · `Arquitectura de Software` · `Sistemas Operativos` · `Procesamiento de Datos`
 
 ---
-
 ## 📫 Contacto
 
+* 🌐 [Portafolio](https://valenn32005.github.io)
 * 💼 [LinkedIn](https://www.linkedin.com/in/valentino-garcia-vazquez-08808b375)
 * ✉️ [Email](mailto:valenngv3@gmail.com)
 
